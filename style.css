@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 10px;
+  background: #f1f5f9;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 16px;
+  background: white;
+  border-radius: 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input, textarea, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+button:active {
+  opacity: 0.85;
+}
+
+/* Card */
+.card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
+
+/* Image pocket */
+.image-pocket {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 12px;
+  padding: 8px;
+  background: #e2e8f0;
+  border-radius: 12px;
+}
+
+.image-pocket img {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.image-pocket::-webkit-scrollbar {
+  display: none;
+}
+
+/* Dark theme */
+body.dark {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body.dark .app {
+  background: #020617;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #020617;
+  color: white;
+  border: 1px solid #334155;
+}
+
+body.dark button {
+  background: #38bdf8;
+  color: #020617;
+}
+
+body.dark .card {
+  background: #020617;
+  border: 1px solid #38bdf8;
+}
