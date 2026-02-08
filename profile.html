@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <h1>Profile Card</h1>
+
+    <!-- Inputs -->
+    <input type="text" placeholder="Name" oninput="cardName.textContent=this.value">
+    <input type="text" placeholder="Role / Profession" oninput="cardRole.textContent=this.value">
+    <textarea placeholder="Bio" oninput="cardBio.textContent=this.value"></textarea>
+    <input type="text" placeholder="Location" oninput="cardLocation.textContent=this.value">
+    <input type="text" placeholder="Contact / Email" oninput="cardContact.textContent=this.value">
+
+    <!-- Upload -->
+    <input type="file" accept="image/*" onchange="uploadImage(event)">
+
+    <!-- Image pocket -->
+    <div class="image-pocket">
+      <img src="https://picsum.photos/200?1">
+      <img src="https://picsum.photos/200?2">
+      <img src="https://picsum.photos/200?3">
+      <img src="https://picsum.photos/200?4">
+      <img src="https://picsum.photos/200?5">
+    </div>
+
+
+    <!-- Buttons -->
+    <button onclick="toggleTheme()">Theme Mode</button>
+    <button onclick="downloadCard()">Download Profile Card</button>
+
+    <!-- Card -->
+    <div class="card" id="card">
+      <img id="cardImage" src="images/img1.jpg">
+      <h2 id="cardName">Your Name</h2>
+      <p id="cardRole"></p>
+      <p id="cardBio"></p>
+      <p id="cardLocation"></p>
+      <p id="cardContact"></p>
+    </div>
+
+  </div>
+
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
